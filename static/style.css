@@ -1,0 +1,251 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Merriweather:wght@700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f9fafb 0%, #f1f5f9 100%);
+  color: #1e293b;
+}
+
+.wrapper {
+  display: flex;
+  flex: 1;
+}
+
+.sidebar {
+  width: 220px;
+  background-color: #0f172a;
+  color: white;
+  padding: 20px;
+}
+
+.sidebar h2 {
+  margin-bottom: 20px;
+}
+
+.sidebar nav a {
+  display: block;
+  color: #cbd5e1;
+  text-decoration: none;
+  margin: 10px 0;
+  transition: color 0.3s;
+}
+
+.sidebar nav a:hover {
+  color: #38bdf8;
+}
+
+.sidebar button {
+  margin-top: 20px;
+  padding: 8px;
+  background-color: #1e293b;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.main-content {
+  flex: 1;
+  padding: 50px;
+  max-width: 900px;
+  margin: auto;
+  animation: fadeIn 1s ease-in-out;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #0f172a;
+}
+
+h2 {
+  font-size: 1.8rem;
+  margin-top: 30px;
+  color: #334155;
+}
+
+p, li {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+/* 🎓 School names styling */
+.school {
+  font-family: 'Merriweather', serif;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #0f172a;
+  color: white;
+  margin-top: auto;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 768px) {
+  .wrapper {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    position: relative;
+  }
+
+  .main-content {
+    padding: 20px;
+    margin: 0;
+  }
+
+  .sidebar nav a {
+    display: inline-block;
+    margin: 10px;
+  }
+}
+
+/* 💼 Experience section styling */
+.experience-entry {
+  margin-bottom: 40px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.experience-entry h3 {
+  font-size: 1.5rem;
+  color: #0f172a;
+  margin-bottom: 5px;
+}
+
+.experience-entry .company {
+  font-size: 1rem;
+  color: #64748b;
+  margin-bottom: 10px;
+  font-style: italic;
+}
+
+.experience-entry ul {
+  list-style-type: disc;
+  padding-left: 20px;
+}
+
+.experience-entry li {
+  margin-bottom: 8px;
+  line-height: 1.6;
+}
+
+/* 🌟 Hero Section */
+.hero-section {
+  background-color: #e0f2fe;
+  padding: 40px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  line-height: 1.8;
+  color: #0f172a;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeSlideUp 0.8s ease forwards;
+}
+
+.hero-section:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.hero-section h2 {
+  color: #1e293b;
+  font-weight: 400;
+  margin-bottom: 20px;
+}
+
+.hero-section h1 {
+  margin-bottom: 10px;
+}
+
+.hero-section h3 {
+  color: #1e293b;
+  margin-bottom: 30px;
+}
+
+.hero-section p {
+  margin-bottom: 20px;
+}
+
+.hero-section .quote {
+  font-style: italic;
+  color: #334155;
+  margin-bottom: 30px;
+}
+
+/* CTA Button */
+.cta-button {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: #0f172a;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: 500;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.cta-button:hover {
+  background-color: #1e293b;
+  transform: scale(1.05);
+}
+
+/* 📞 Contact Section */
+.contact-section {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 10px;
+  line-height: 1.8;
+  color: #0f172a;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeSlideUp 0.8s ease forwards;
+  animation-delay: 0.3s; /* staggered for nice effect */
+}
+
+.contact-section:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.contact-section h2 {
+  margin-bottom: 10px;
+}
+
+.contact-section p {
+  margin-bottom: 8px;
+}
+
+/* ✨ Animation Keyframes */
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% block title %}Education{% endblock %}
+{% block content %}
+<h1>Education</h1>
+<ul>
+    <li><span class="school">University of Maryland</span> — Bachelor's degree, Software Development and Security (June 2023 – December 2024)</li>
+    <li><span class="school">Essex County College</span> — Associate's degree, Computer Engineering (2018 – 2021)</li>
+    <li><span class="school">Kwame Nkrumah University of Science and Technology, Kumasi</span> — Bachelor's degree, Economics (September 2016 – March 2017)</li>
+    <li><span class="school">Presbyterian Boys' Senior High School</span> — High School Diploma, Business (November 2013 – May 2016)</li>
+</ul>
+
+<h2>Certifications</h2>
+<ul>
+    <li>AWS Certified Cloud Practitioner</li>
+    <li>CompTIA Security+</li>
+    <li>Scrum Master Certified(SMC)</li>
+</ul>
+
+<h2>Resume</h2>
+<p><a href="{{ url_for('static', filename='resume.pdf') }}" target="_blank">Download Resume (PDF)</a></p>
+{% endblock %}

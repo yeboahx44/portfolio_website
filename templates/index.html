@@ -1,0 +1,47 @@
+{% extends 'base.html' %}
+{% block title %}Home{% endblock %}
+{% block content %}
+<div class="hero-section">
+    <h2>Welcome to My Portfolio</h2>
+
+    <h1>Hi, I'm Kwaku Boadi Yeboah</h1>
+    <h3>
+        Aspiring Cloud Engineer | B.S. in Software Development & Security (in progress)
+    </h3>
+
+    <p>
+        I’m a soon-to-be graduate with a strong foundation in software development, system security,
+        and cloud technologies. My military background has strengthened my attention to detail,
+        reliability, and ability to perform under pressure; qualities I’m eager to bring to a
+        cloud engineering team.
+    </p>
+
+    <p>
+        I’m currently completing the final three courses of my degree while serving in the U.S. military.
+        As I prepare to transition into civilian life, I’m
+        <strong>actively seeking a remote or online internship in Cloud Engineering</strong>
+        to gain hands-on experience and continue building my technical skills.
+    </p>
+
+    <p>
+        My goal is to contribute to building <strong>secure, scalable, and efficient cloud systems</strong>
+        while learning from experienced engineers and growing within the field.
+    </p>
+
+    <p class="quote">
+        “Building secure, scalable solutions in the cloud.”
+    </p>
+
+    <a href="{{ url_for('experience') }}" class="cta-button">
+       View My Work
+    </a>
+</div>
+
+<div class="contact-section">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="mailto:yeboahx44@gmail.com">yeboahx44@gmail.com</a></p>
+    <p>Phone: +1 678 769 8763</p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/kwaku-yeboah-47a244201" target="_blank">linkedin.com/in/kwaku-yeboah-47a244201</a></p>
+    <p>Github: <a href="https://github.com/yeboahx44" target="_blank">github.com/yeboahx44</a></p>
+</div>
+{% endblock %}

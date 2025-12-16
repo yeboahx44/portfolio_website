@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="f01cc8dd-ddc5-418b-98d2-e97badc9cf46" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../../README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../CYOP 300/Resume Website/.idea/Resume Website.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Resume/Structure" beforeDir="false" afterPath="$PROJECT_DIR$/../Resume/Structure" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Resume/app.py" beforeDir="false" afterPath="$PROJECT_DIR$/../Resume/app.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Resume/static/css/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/../Resume/static/css/style.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Resume/static/js/darkmode.js" beforeDir="false" afterPath="$PROJECT_DIR$/../Resume/static/js/darkmode.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Resume/templates/about.html" beforeDir="false" afterPath="$PROJECT_DIR$/../Resume/templates/about.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Resume/templates/base.html" beforeDir="false" afterPath="$PROJECT_DIR$/../Resume/templates/base.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Resume/templates/contact.html" beforeDir="false" afterPath="$PROJECT_DIR$/../Resume/templates/contact.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Resume/templates/education.html" beforeDir="false" afterPath="$PROJECT_DIR$/../Resume/templates/education.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Resume/templates/experience.html" beforeDir="false" afterPath="$PROJECT_DIR$/../Resume/templates/experience.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Resume/templates/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/../Resume/templates/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Resume/templates/projects.html" beforeDir="false" afterPath="$PROJECT_DIR$/../Resume/templates/projects.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Resume/templates/resume.html" beforeDir="false" afterPath="$PROJECT_DIR$/../Resume/templates/resume.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../kwaku/.idea/kwaku.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../polished_portfolio_site (1)/.idea/polished_portfolio_site (1).iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../polished_portfolio_site (2)/.idea/polished_portfolio_site (2).iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../polished_portfolio_site (3)/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../polished_portfolio_site (3)/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../polished_portfolio_site (3)/.idea/polished_portfolio_site (3).iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../polished_portfolio_site (3)/templates/projects.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../polished_portfolio_site/.idea/polished_portfolio_site.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="HTML File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+    <option name="UPDATE_TYPE" value="REBASE" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
+  <component name="ProjectId" id="35B9myAFAWLnSA0ubXrG6lHWrlR" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
+    "Python.app.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "Merging main",
+    "last_opened_file_path": "/Users/legacygh/Desktop/UMGC/portfolio website"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration default="true" type="PythonConfigurationType" factoryName="Python">
+      <module name="portfolio website" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="Tox" factoryName="Tox">
+      <module name="portfolio website" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="ccruntests" factoryName="Run Study Tests">
+      <module name="portfolio website" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <option name="studyTest" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="docs" factoryName="Docutils task">
+      <module name="portfolio website" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="docutils_input_file" value="" />
+      <option name="docutils_output_file" value="" />
+      <option name="docutils_params" value="" />
+      <option name="docutils_task" value="" />
+      <option name="docutils_open_in_browser" value="false" />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="docs" factoryName="Sphinx task">
+      <module name="portfolio website" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="docutils_input_file" value="" />
+      <option name="docutils_output_file" value="" />
+      <option name="docutils_params" value="" />
+      <option name="docutils_task" value="" />
+      <option name="docutils_open_in_browser" value="false" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-0e3be3396995-c546a90a8094-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-242.23339.19" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="f01cc8dd-ddc5-418b-98d2-e97badc9cf46" name="Changes" comment="" />
+      <created>1762572762918</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1762572762918</updated>
+    </task>
+    <servers />
+  </component>
+</project>

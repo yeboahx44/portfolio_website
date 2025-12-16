@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}My Portfolio{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="wrapper">
+        <div class="sidebar">
+            <h2>Kwaku Boadi Yeboah</h2>
+            <p>Cloud Engineer</p>
+            <nav>
+                <a href="{{ url_for('index') }}">Home</a>
+                <a href="{{ url_for('education') }}">Education</a>
+                <a href="{{ url_for('experience') }}">Experience</a>
+                <a href="{{ url_for('projects') }}">Projects</a>
+            </nav>
+        </div>
+        <div class="main-content">
+            {% block content %}{% endblock %}
+        </div>
+    </div>
+    <footer>
+        &copy; 2025 Kwaku Boadi Yeboah
+    </footer>
+</body>
+</html>
